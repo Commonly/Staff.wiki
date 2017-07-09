@@ -3,26 +3,41 @@
 3. target = online player name
 
 /staffmode (aliases: sm, s, moderator, mod)
+
 usage: /<command> [target]
+
 permission: staff.staff
+
 description: Toggles staff mode
 
 /teleport (aliases: tp, tpo)
+
 usage: /<command> <target> [target]
+
 permission: staff.teleport
+
 description: teleport yourself to a player or teleport a player to another player.
 
 /teleporthere (aliases: tphere, there, th)
+
 usage: /<command> <target>
+
 permission: staff.teleporthere
+
 description: teleport a player to you
 
 /vanish (aliases: v)
+
 usage: /<command> [target]
+
 permission: staff.vanish
+
 description: vanish yourself or another player
 
 /screenshare (aliases: freeze, ss)
+
 usage: /<command> <target>
+
 permission: staff.ss
+
 description: freeze target player.
