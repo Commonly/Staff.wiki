@@ -1,6 +1,6 @@
-<> = required
-[] = optional
-target = online player name
+1. <> = required
+2. [] = optional
+3. target = online player name
 
 /staffmode (aliases: sm, s, moderator, mod)
 usage: /<command> [target]
