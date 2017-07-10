@@ -45,3 +45,65 @@ usage: /<command> <target>
 permission: staff.ss
 
 description: freeze target player.
+
+
+/helpop (aliases: helpme, hop, request, req)
+
+usage: /<command> <args>
+
+permission: staff.helpop
+
+description: Ask for help
+
+
+/stafflib (aliases: slib, stlib)
+
+usage: /<command> <args>
+
+permission: staff.stafflib
+
+description: plugin command
+
+
+Permission Groups:
+
+
+staff.admin (default: op)
+
+included permissions: staff.modplus, staff.edit, staff.stafflib
+
+description: admin commands (all features)
+
+
+staff.modplus (default: op)
+
+included permissions: staff.moderator, staff.teleporthere, staff.tpother
+
+description: mod+ commands (teleport players to different players, and teleporting players to them)
+
+
+staff.moderator (default: op)
+
+included permissions: staff.staff, staff.teleport, staff.vanish, staff.ss
+
+description: basic moderator commands (toggling staff mode, teleporting to other players, vanishing and freezing players)
+
+
+staff.user (default: everyone)
+
+included permissions: staff.helpop
+
+description: basic commands (gives player permission to use /helpop)
+
+
+Other permissions:
+
+
+staff.edit (default: op)
+
+description: Allows user to edit whilst in staffmode (place blocks, destroy blocks)
+
+
+staff.tpother (default: op)
+
+description: Allows user to teleport one player to another.
