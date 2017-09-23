@@ -4,7 +4,7 @@
 
 /staffmode (aliases: sm, s, moderator, mod)
 
-usage: /<command> [target]
+usage: /<command> [target] [vanishonjoin]
 
 permission: staff.staff
 
