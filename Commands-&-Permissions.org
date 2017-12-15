@@ -1,109 +1,16 @@
-1. <> = required
-2. [] = optional
-3. target = online player name
-
-/staffmode (aliases: sm, s, moderator, mod)
-
-usage: /<command> [target] [vanishonjoin]
-
-permission: staff.staff
-
-description: Toggles staff mode
-
-
-/teleport (aliases: tp, tpo)
-
-usage: /<command> <target> [target]
-
-permission: staff.teleport
-
-description: teleport yourself to a player or teleport a player to another player.
-
-
-/teleporthere (aliases: tphere, there, th)
-
-usage: /<command> <target>
-
-permission: staff.teleporthere
-
-description: teleport a player to you
-
-
-/vanish (aliases: v)
-
-usage: /<command> [target]
-
-permission: staff.vanish
-
-description: vanish yourself or another player
-
-
-/screenshare (aliases: freeze, ss)
-
-usage: /<command> <target>
-
-permission: staff.ss
-
-description: freeze target player.
-
-
-/helpop (aliases: helpme, hop, request, req)
-
-usage: /<command> <args>
-
-permission: staff.helpop
-
-description: Ask for help
-
-
-/stafflib (aliases: slib, stlib)
-
-usage: /<command> <args>
-
-permission: staff.stafflib
-
-description: plugin command
-
-
-Permission Groups:
-
-
-staff.admin (default: op)
-
-included permissions: staff.modplus, staff.edit, staff.stafflib
-
-description: admin commands (all features)
-
-
-staff.modplus (default: op)
-
-included permissions: staff.moderator, staff.teleporthere, staff.tpother
-
-description: mod+ commands (teleport players to different players, and teleporting players to them)
-
-
-staff.moderator (default: op)
-
-included permissions: staff.staff, staff.teleport, staff.vanish, staff.ss
-
-description: basic moderator commands (toggling staff mode, teleporting to other players, vanishing and freezing players)
-
-
-staff.user (default: everyone)
-
-included permissions: staff.helpop
-
-description: basic commands (gives player permission to use /helpop)
-
-
-Other permissions:
-
-
-staff.edit (default: op)
-
-description: Allows user to edit whilst in staffmode (place blocks, destroy blocks)
-
-
-staff.tpother (default: op)
-
-description: Allows user to teleport one player to another.
+|Command|Permission|
+|---+---+-----|
+|/staffmode|staff.staff|
+|/teleport|staff.teleport|
+|/teleporthere|staff.teleporthere|
+|/vanish|staff.vanish|
+|/screenshare|staff.ss|
+|/helpop|staff.helpop|
+|/stafflib|staff.stafflib|
+Permissions and Children:
+|Permission|Children|
+|---+---+-----|
+|staff.admin|staff.modplus, staff.edit, staff.stafflib|
+|staff.modplus|staff.moderator, staff.teleporthere, staff.tpother|
+|staff.moderator|staff.staff, staff.teleport, staff.vanish, staff.ss|
+|staff.user|staff.helpop|
